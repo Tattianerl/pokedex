@@ -1,0 +1,156 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center; 
+    align-items: center;     
+    background-image: url('./assets/pikachu-bg.jpg');
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+}
+
+/* Container principal */
+.container {
+    display: flex;
+    flex-direction: column;  
+    align-items: center;     
+    max-width: 900px;
+    width: 100%;
+    text-align: center;
+    padding: 20px 30px;
+    border-radius: 16px;
+    background-color: rgba(255, 255, 255, 0.75); 
+    backdrop-filter: blur(6px); /* 🔹 Efeito vidro */
+    box-shadow: 0 5px 20px rgba(0,0,0,0.25);
+}
+
+h1 {
+    margin-bottom: 10px;
+    font-size: 2rem;
+}
+
+.instrucao {
+    margin-bottom: 20px;
+    font-size: 1rem;
+}
+
+/* Área de busca */
+.controls {
+    display: flex;
+    justify-content: center;
+    gap: 10px; 
+    margin-bottom: 20px;
+    width: 100%;
+    max-width: 600px;
+}
+
+.controls input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+}
+
+.controls input:focus {
+    outline: 2px solid #78C850; /* 🔹 Destaque ao digitar */
+}
+
+.controls button {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 6px;
+    background-color: #78C850;
+    color: #fff;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.controls button:hover {
+    background-color: #A8B820;
+}
+
+.controls button:focus {
+    outline: 3px solid #FFD700; /* 🔹 Acessibilidade teclado */
+    outline-offset: 2px;
+}
+
+.controls button:active {
+    transform: scale(0.96);
+}
+
+/* Grid de cards */
+.pokemon-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+    width: 100%;
+}
+
+/* Card de Pokémon */
+.pokemon-card {
+    background-color: #f8f8f8;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+    transition: transform 0.2s, box-shadow 0.2s;
+    text-align: center;
+}
+
+.pokemon-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 16px rgba(0,0,0,0.25);
+}
+
+.pokemon-card img {
+    width: 120px;
+    max-height: 120px;
+    object-fit: contain;
+}
+
+.pokemon-card h2 {
+    margin: 10px 0 5px;
+    font-size: 1.2rem;
+}
+
+.pokemon-card p {
+    margin: 4px 0;
+    font-size: 0.95rem;
+}
+
+/* Classes de background para tipos */
+.bg-grass    { background-color: #78C850; color: #fff; }
+.bg-fire     { background-color: #F08030; color: #fff; }
+.bg-water    { background-color: #6890F0; color: #fff; }
+.bg-electric { background-color: #F8D030; color: #222; }
+.bg-ice      { background-color: #98D8D8; color: #222; }
+.bg-fighting { background-color: #C03028; color: #fff; }
+.bg-poison   { background-color: #A040A0; color: #fff; }
+.bg-ground   { background-color: #E0C068; color: #222; }
+.bg-flying   { background-color: #A890F0; color: #fff; }
+.bg-psychic  { background-color: #F85888; color: #fff; }
+.bg-bug      { background-color: #A8B820; color: #222; }
+.bg-rock     { background-color: #B8A038; color: #fff; }
+.bg-ghost    { background-color: #705898; color: #fff; }
+.bg-dark     { background-color: #705848; color: #fff; }
+.bg-dragon   { background-color: #7038F8; color: #fff; }
+.bg-steel    { background-color: #B8B8D0; color: #222; }
+.bg-fairy    { background-color: #EE99AC; color: #222; }
+
+/* Acessibilidade - esconder visualmente mas manter no leitor de tela */
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    border: 0;
+}

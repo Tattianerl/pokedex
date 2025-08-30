@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokédex Avançada</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <h1>Pokédex</h1>
+
+        <p class="instrucao">
+            Digite o nome ou ID do Pokémon no campo abaixo e clique em <strong>"Buscar"</strong> para ver suas informações.
+        </p>
+
+        <form class="controls" role="search" aria-label="Buscar Pokémon" id="form-busca">
+            <label for="input-pokemon" class="sr-only">Nome ou ID do Pokémon</label>
+            <input 
+                type="text" 
+                id="input-pokemon" 
+                name="pokemon" 
+                placeholder="Ex: pikachu ou 25" 
+                required
+                aria-required="true"
+            >
+            <button type="submit" id="btn-buscar">Buscar</button>
+        </form>
+
+        <section 
+            id="pokemon-container" 
+            class="pokemon-container" 
+            aria-live="polite" 
+            aria-atomic="true">
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
