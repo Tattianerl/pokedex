@@ -45,7 +45,7 @@ O objetivo é **praticar consumo de APIs REST, manipulação de DOM e estilizaç
 ## Deploy
 
 Você pode acessar a Pokédex online através do link do deploy:  
-[🔗 Ver Pokédex Online](COLE_AQUI_SEU_LINK_DO_DEPLOY)
+[🔗 Ver Pokédex Online](https://tattianerl.github.io/pokedex/)
 
 ## Demonstração
 
